@@ -1,6 +1,6 @@
 # LeetCode Tracker
 
-An interactive, searchable tracker for 49 LeetCode problems, with clickable problem links and completion tracking.
+An interactive, searchable tracker for 47 LeetCode problems, with clickable problem links and completion tracking.
 
 ## Features
 
